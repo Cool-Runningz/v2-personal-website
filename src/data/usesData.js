@@ -35,22 +35,7 @@ const usesData = [
                 name: "Warp",
                 url: "https://www.warp.dev/",
                 description: 'The intelligent terminal.'
-            },
-            {
-                name: "Cobalt2 theme by Wes Bos",
-                url: "https://github.com/wesbos/Cobalt2-iterm",
-                description: "Terminal theme of choice"
-            },
-            {
-                name: "Oh My Zsh",
-                url: "https://ohmyz.sh/",
-                description: "framework for managing zsh configurations."
-            },
-            {
-                name: "zsh-syntax-highlighting",
-                url: "https://github.com/zsh-users/zsh-syntax-highlighting",
-                description: "Adds syntax highlighting when typing terminal commands"
-            },
+            }, 
             {
                 name: "bat",
                 url: "https://github.com/sharkdp/bat",
@@ -93,46 +78,46 @@ const usesData = [
         items: [
             {
                 name: "LG 38-inch UltraWide Curved WQHD Monitor 🖥",
-                url: "https://amzn.to/3R9x2eM", 
+                url: "https://link.amazon/B04vxygod", 
                 description: "The original model I bought seems to be discontinued so the link provided is to a similar model."
             },
             {
                 name: "Uplift L-shaped Standing Desk (Bamboo top)",
-                url: "https://amzn.to/3LVpgUV",
+                url: "https://link.amazon/B0f1g23uf",
             },
             {
                 name: "Das Model S Mechanical Keyboard ⌨️",
-                url: "https://amzn.to/3BK0dz7" 
+                url: "https://link.amazon/B0hFDQyK1" 
             },
             {
                 name: "Laptop Stand",
-                url: "https://amzn.to/3UvQlSp" 
+                url: "https://link.amazon/B0iBwESJm" 
             },
             {
                 name: "Logitech M720 Triathlon Mouse",
-                url: "https://amzn.to/3r5rpUf" 
+                url: "https://link.amazon/B0gg0Hrk4" 
             },
             {
                 name: "CalDigit Thunderbolt 3 Dock",
-                url: "https://amzn.to/3xPJ2v0" 
+                url: "https://link.amazon/B01qqaQ5n" 
             },
             {
                 name: "Apple AirPods",
-                url: "https://amzn.to/3r6wJXk" 
+                url: "https://link.amazon/B0decAQdz" 
             },
             {
                 name: "Sony WH-1000XM4 🎧",
-                url: "https://www.amazon.com/dp/B0863TXGM3", 
+                url: "https://link.amazon/B08YqQEpy", 
                 description: "Noise Cancelling, Over-ear Headphones"
             },
             {
                 name: "Remarkable 2",
-                url: "https://remarkable.com/",
+                url: "https://link.amazon/B02xO7ZXs",
                 description: "E-ink tablet that feels like writing on paper. I store all my handwritten notes here and love the tactile nature of it."
             },
             {
                 name: "Kindle Scribe",
-                url: "https://www.amazon.com/dp/B09BRZBK15",
+                url: "https://link.amazon/B0dxfygxN",
             },
             {
                 name: "FluidStance",
@@ -164,8 +149,8 @@ const usesData = [
                 description: "Time awareness in your menubar"
             },
             {
-                name: "Sunsama",
-                url: "https://try.sunsama.com/s9ge3hch67lp",
+                name: "Ellie Planner",
+                url: "https://ellieplanner.com/",
                 description: "The digital daily planner that helps you feel calm and stay focused."
             }
         ]
@@ -213,12 +198,12 @@ const usesData = [
             },
             {
                 name: "Cleanshot X",
-                url: "https://cleanshot.com/",
+                url: "https://go.cleanshot.com/TPD",
                 description: "For video recordings"
             },
             {
                 name: "Superwhisper",
-                url: "https://superwhisper.com/",
+                url: "https://superwhisper.link/TPD",
                 description: "Speech-to-text tool"
             },
             {
@@ -235,11 +220,6 @@ const usesData = [
                 name: "Magnet",
                 url: "https://magnet.crowdcafe.com/",
                 description: "Move and resize windows on macOS with keyboard shortcuts. (I use Rectangle, an open source alternative, on my work computer.)"
-            },
-             {
-                name: 'HEIC Converter',
-                url: 'https://sindresorhus.com/heic-converter',
-                description: 'Convert HEIC images to JPEG or PNG'
             },
             {
                 name: 'Vanilla',
